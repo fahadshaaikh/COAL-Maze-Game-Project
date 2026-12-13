@@ -1,0 +1,13 @@
+# Visual Studio and build output
+.vs/
+Debug/
+Release/
+MazeGame/
+*.user
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# Recordings
+*.mp4
