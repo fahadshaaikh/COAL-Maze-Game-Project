@@ -8,6 +8,3 @@ MazeGame/
 *.exe
 *.pdb
 *.ilk
-
-# Recordings
-*.mp4
